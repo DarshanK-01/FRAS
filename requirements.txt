@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+passlib[bcrypt]
+bcrypt==4.0.1
+python-jose[cryptography]
+python-multipart
+opencv-python
+torch
+torchvision
+insightface
+facenet-pytorch
+onnxruntime
+Pillow
+numpy<2
